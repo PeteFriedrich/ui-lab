@@ -8,7 +8,17 @@
     {% tailwind_css %}
     <title>UI Lab | {% block title %}{% endblock title %}</title>
 </head>
-<body>
-    {% block content %}{% endblock content %}
+<body class="text-lg bg-stone-50 text-stone-800">
+
+<nav class="text-xl font-bold bg-stone-200 text-stone-800 shadow-md shadow-stone-400">
+    <div class="flex justify-center h-fit text-center">
+        <a href="{% url 'home' %}" class="shadow-sm hover:shadow-none shadow-stone-400 px-3 py-1 m-2 border-2 rounded-lg border-stone-400 hover:bg-stone-500 hover:text-stone-100">Home</a>
+        <a href="{% url 'layouts' %}" class="shadow-sm hover:shadow-none shadow-stone-400 px-3 py-1 m-2 border-2 rounded-lg border-stone-400 hover:bg-stone-500 hover:text-stone-100">Layouts</a>
+        <a href="{% url 'home' %}" class="shadow-sm hover:shadow-none shadow-stone-400 px-3 py-1 m-2 border-2 rounded-lg border-stone-400 hover:bg-stone-500 hover:text-stone-100">Components</a>
+        <a href="{% url 'home' %}" class="shadow-sm hover:shadow-none shadow-stone-400 px-3 py-1 m-2 border-2 rounded-lg border-stone-400 hover:bg-stone-500 hover:text-stone-100">Themes</a>
+    </div>
+</nav>
+{% block content %}{% endblock content %}
+
 </body>
 </html>

@@ -1,0 +1,108 @@
+{% extends "core/base.html" %}
+{% block title %}Layouts{% endblock title %}
+{% block content %}
+<div class="px-3 pt-6 text-stone-800 pb-5">
+    <div class="text-center">
+        <h1 class="text-6xl font-bold pb-3">Page Layouts</h1>
+        <p class="text-xl">Refresh to change lorem ipsum</p>
+    </div>
+    <div class="">
+        <h2 class="text-4xl font-bold">Using Flex:</h2>
+    </div>
+</div>
+{% comment "Columns section flex" %}2 columns half each : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h3 class="text-3xl font-bold">Two Columns - 1/2, 1/2</h3>
+</div>
+<section class="flex lg:flex-row gap-5 mb-3 p-3 border-b-2">
+    <div class="bg-orange-100 lg:flex-1 p-3">
+        <h3 class="text-3xl font-bold mb-3">Column One</h3>
+        {% lorem 3 b random %}
+    </div>
+    <div class="bg-orange-100 lg:flex-1 p-3">
+        <h3 class="text-3xl font-bold mb-3">Column Two</h3>
+        {% lorem 3 b random %}
+    </div>
+</section>
+{% comment "Columns section flex" %}sidebar(1/4) and content(3/4) : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h3 class="text-3xl font-bold mt-3">Sidebar and Content - 1/4, 3/4</h3>
+</div>
+<section class="text-slate-900 flex flex-col-reverse lg:flex-row gap-5 mb-3 p-3 border-b-2">
+    <aside class="bg-orange-100 lg:flex-1 p-3">
+        <h3 class="text-3xl font-bold mb-3">Side Bar</h3>
+        {% lorem 1 b random %}
+    </aside>
+    <div class="bg-orange-100 lg:flex-3 p-3">
+        <h3 class="text-3xl font-bold mb-3">Content</h3>
+        {% lorem 5 b random %}
+    </div>
+</section>
+{% comment "Columns section flex" %}sidebar(2/12), content(8/12), sidebar(2/12) : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h3 class="text-3xl font-bold mt-3">Sidebar, Content & Sidebar - 2/12, 8/12, 2/12</h3>
+</div>
+<section class="text-slate-900 flex lg:flex-row gap-5 mb-3 p-3 border-b-2">
+    <aside class="bg-orange-100 lg:flex-1 p-3">
+        <h3 class="text-3xl font-bold mb-3">Side Bar One</h3>
+        {% lorem 1 b random %}
+    </aside>
+    <div class="bg-orange-100 lg:flex-4 p-3">
+        <h3 class="text-3xl font-bold mb-3">Content</h3>
+        {% lorem 5 b random %}
+    </div>
+    <aside class="bg-orange-100 lg:flex-1 p-3">
+        <h3 class="text-3xl font-bold mb-3">Side Bar Two</h3>
+        {% lorem 1 b random %}
+    </aside>
+</section>
+<div class="">
+    <h2 class="text-4xl font-bold px-3">Using Grid:</h2>
+</div>
+{% comment "Columns section Grid" %}2 columns half each : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h2 class="text-3xl font-bold">Two Columns - 1/2, 1/2</h2>
+</div>
+<section class="grid grid-col-1 lg:grid-cols-2 gap-5 mb-3 p-3 border-b-2">
+    <div class="bg-orange-100 p-3">
+        <h3 class="text-3xl font-bold mb-3">Column One</h3>
+        {% lorem 3 b random %}
+    </div>
+    <div class="bg-orange-100 p-3">
+        <h3 class="text-3xl font-bold mb-3">Column Two</h3>
+        {% lorem 3 b random %}
+    </div>
+</section>
+{% comment "Columns section Grid" %}sidebar(1/4) and content(3/4) : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h3 class="text-3xl font-bold mt-3">Sidebar and Content - 1/4, 3/4</h3>
+</div>
+<section class="grid grid-cols-1 lg:grid-cols-4 gap-5 mb-3 p-3 border-b-2">
+    <aside class="bg-orange-100 p-3">
+        <h2 class="text-3xl font-bold mb-3">Side Bar</h2>
+        {% lorem 1 b random %}
+    </aside>
+    <div class="bg-orange-100 lg:col-span-3 p-3">
+        <h2 class="text-3xl font-bold mb-3">Content</h2>
+        {% lorem 5 b random %}
+    </div>
+</section>
+{% comment "Columns section Grid" %}sidebar(2/12), content(8/12), sidebar(2/12) : mobile vertical{% endcomment %}
+<div class="text-center">
+    <h2 class="text-3xl font-bold mt-3">Sidebar, Content & Sidebar - 2/12, 8/12, 2/12</h2>
+</div>
+<section class="text-slate-900 grid grid-cols-1 lg:grid-cols-6 gap-5 mb-3 p-3 border-b-2">
+    <aside class="bg-orange-100  p-3">
+        <h2 class="text-3xl font-bold mb-3">Side Bar One</h2>
+        {% lorem 1 b random %}
+    </aside>
+    <div class="bg-orange-100 lg:col-span-4 p-3">
+        <h2 class="text-3xl font-bold mb-3">Content</h2>
+        {% lorem 5 b random %}
+    </div>
+    <aside class="bg-orange-100 p-3">
+        <h2 class="text-3xl font-bold mb-3">Side Bar Two</h2>
+        {% lorem 1 w random %}
+    </aside>
+</section>
+{% endblock content %}
