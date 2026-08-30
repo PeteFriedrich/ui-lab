@@ -9,3 +9,8 @@ def index(request):
 def layouts(request):
     context = {}
     return render(request, "core/layouts.html", context)
+
+
+def components(request):
+    context = {}
+    return render(request, "core/components.html", context)
